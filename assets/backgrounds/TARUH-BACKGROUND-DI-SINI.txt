@@ -1,0 +1,12 @@
+BACKGROUND WEBSITE
+
+Simpan background utama di folder ini dengan nama:
+background-utama.jpg
+
+Ukuran kanvas: 1080 x 1920 px (rasio vertikal 9:16).
+Format: JPG atau WebP, kualitas tinggi.
+
+Buat tanpa tulisan, nama, tanggal, tombol, atau foto pasangan.
+Sisakan area tengah yang cukup untuk konten website.
+Jika ingin background berbeda untuk beberapa bagian, buat masing-masing
+1080 x 1920 px. Baca README.txt di folder utama untuk panduan lengkap.

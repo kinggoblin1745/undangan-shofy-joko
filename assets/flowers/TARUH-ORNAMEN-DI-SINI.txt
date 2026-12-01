@@ -1,0 +1,17 @@
+ORNAMEN BUNGA DAN DAUN
+
+Simpan setiap ornamen sebagai file terpisah dengan background transparan.
+Gunakan PNG atau WebP transparan (bukan JPG).
+
+Ukuran kanvas yang disarankan:
+- Bunga/rangkaian samping kiri atau kanan: 500 x 1400 px.
+- Bunga sudut: 600 x 600 px.
+- Bunga gantung: 500 x 1000 px.
+- Garland/rangkaian horizontal: 1400 x 600 px.
+- Ranting atau daun memanjang: 400 x 1200 px.
+- Bunga kecil: 512 x 512 px.
+- Kelopak atau daun kecil: 300 x 300 px.
+
+Contoh nama file: bunga-kiri.png, bunga-kanan.png, bunga-sudut.png.
+Setelah menambahkan file, daftarkan namanya di manifest.json agar tampil dan
+bergerak sebagai ornamen parallax. Baca README.txt di folder utama.

@@ -1,0 +1,15 @@
+PETUNJUK FOTO PASANGAN
+======================
+
+Letakkan file PNG transparan milik Anda di folder ini:
+
+assets/portraits/
+
+Nama file WAJIB persis:
+shofy&joko.png
+
+Jangan ubah nama file atau lokasi folder.
+Foto yang sama akan tampil di halaman pembuka dan bagian Mempelai.
+Gunakan file PNG asli dengan background transparan, bukan screenshot thumbnail.
+
+Jam acara dan countdown sudah diatur ke 10.00 WIB, Senin 18 Januari 2027.

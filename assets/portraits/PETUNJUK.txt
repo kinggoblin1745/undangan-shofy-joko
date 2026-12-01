@@ -1,0 +1,14 @@
+FOTO MEMPELAI
+
+Buat dua file PNG transparan secara terpisah:
+- shofy.png — foto Nur Aulia Shofy.
+- joko.png — foto M Joko Syahid.
+
+Ukuran masing-masing: 1200 x 1800 px (rasio 2:3).
+Format: PNG dengan alpha channel/transparansi asli.
+Gunakan foto utuh dari kepala sampai kaki dan sisakan ruang transparan
+sekitar 5–10% di sekeliling subjek.
+
+Jika membuat foto profil setengah badan untuk frame khusus, ukuran sumber
+1000 x 1400 px. Frame dekoratif terpisah juga 1000 x 1400 px PNG transparan.
+Jangan gabungkan kedua mempelai dalam satu file jika ingin animasi terpisah.

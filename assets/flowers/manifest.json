@@ -1,0 +1,122 @@
+[
+  {
+    "file": "Bunga gantung kiri.png",
+    "position": "left",
+    "width": "clamp(105px,17vw,220px)",
+    "top": "1%",
+    "depth": 0.07,
+    "opacity": 0.98,
+    "rotate": -8,
+    "duration": "25s"
+  },
+  {
+    "file": "Bunga gantung kanan.png",
+    "position": "right",
+    "width": "clamp(105px,17vw,220px)",
+    "top": "1%",
+    "depth": 0.08,
+    "opacity": 0.98,
+    "rotate": 8,
+    "duration": "27s"
+  },
+  {
+    "file": "Bunga sudut kiri.png",
+    "position": "left",
+    "width": "clamp(125px,22vw,260px)",
+    "top": "18%",
+    "depth": 0.12,
+    "opacity": 0.96,
+    "rotate": -5,
+    "duration": "24s"
+  },
+  {
+    "file": "Bunga sudut kanan.png",
+    "position": "right",
+    "width": "clamp(125px,22vw,260px)",
+    "top": "44%",
+    "depth": 0.12,
+    "opacity": 0.96,
+    "rotate": 5,
+    "duration": "26s"
+  },
+  {
+    "file": "Rangkaian bunga sisi kiri.png",
+    "position": "left",
+    "width": "clamp(90px,16vw,205px)",
+    "top": "72%",
+    "depth": 0.1,
+    "opacity": 0.94,
+    "rotate": -4,
+    "duration": "28s"
+  },
+  {
+    "file": "Rangkaian bunga sisi kanan.png",
+    "position": "right",
+    "width": "clamp(90px,16vw,205px)",
+    "top": "72%",
+    "depth": 0.1,
+    "opacity": 0.94,
+    "rotate": 4,
+    "duration": "29s"
+  },
+  {
+    "file": "Garland bunga horizontal.png",
+    "position": "center",
+    "width": "min(94vw,850px)",
+    "top": "0%",
+    "depth": 0.05,
+    "opacity": 0.98,
+    "rotate": 0,
+    "duration": "30s"
+  },
+  {
+    "file": "Ornamen bunga kecil.png",
+    "position": "left",
+    "width": "clamp(52px,8vw,105px)",
+    "top": "37%",
+    "depth": 0.15,
+    "opacity": 0.95,
+    "rotate": -12,
+    "duration": "19s"
+  },
+  {
+    "file": "Daun kecil.png",
+    "position": "right",
+    "width": "clamp(45px,7vw,90px)",
+    "top": "58%",
+    "depth": 0.17,
+    "opacity": 0.86,
+    "rotate": 18,
+    "duration": "22s"
+  },
+  {
+    "file": "Kelopak bunga.png",
+    "position": "left",
+    "width": "clamp(42px,6vw,78px)",
+    "top": "84%",
+    "depth": 0.16,
+    "opacity": 0.82,
+    "rotate": -10,
+    "duration": "20s"
+  },
+  {
+    "file": "Taburan bunga kecil.png",
+    "position": "center",
+    "width": "min(82vw,620px)",
+    "top": "28%",
+    "depth": 0.04,
+    "opacity": 0.42,
+    "rotate": 0,
+    "duration": "32s"
+  },
+  {
+    "file": "Ranting dan daun memanjang.png",
+    "position": "right",
+    "width": "clamp(42px,7vw,85px)",
+    "top": "18%",
+    "depth": 0.13,
+    "opacity": 0.9,
+    "rotate": 8,
+    "duration": "27s"
+  }
+]

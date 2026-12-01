@@ -1,0 +1,15 @@
+PANDUAN ASET WEBSITE
+
+Baca README.txt di folder utama untuk panduan lengkap dan ukuran setiap gambar.
+Ringkasan ukuran:
+- Background utama: 1080 x 1920 px, JPG/WebP.
+- Bunga samping: 500 x 1400 px, PNG/WebP transparan.
+- Bunga sudut: 600 x 600 px, PNG/WebP transparan.
+- Bunga gantung: 500 x 1000 px, PNG/WebP transparan.
+- Garland horizontal: 1400 x 600 px, PNG/WebP transparan.
+- Foto Shofy dan Joko: masing-masing 1200 x 1800 px, PNG transparan.
+- Musik: MP3.
+
+Letakkan background di assets/backgrounds, ornamen di assets/flowers, foto di
+assets/portraits, dan musik langsung di assets. Daftarkan setiap ornamen bunga
+di assets/flowers/manifest.json agar dimuat sebagai layer animasi/parallax.

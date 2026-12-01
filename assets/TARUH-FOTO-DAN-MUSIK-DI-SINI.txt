@@ -1,0 +1,11 @@
+FOTO DAN MUSIK
+
+Foto mempelai disimpan di assets/portraits/:
+- shofy.png: 1200 x 1800 px, PNG transparan.
+- joko.png: 1200 x 1800 px, PNG transparan.
+
+Musik disimpan langsung di folder assets/ dengan nama music.mp3.
+Format musik: MP3.
+
+Untuk ukuran background, bunga, frame, dan kartu dekoratif, baca README.txt
+di folder utama. Pastikan nama file dan lokasi folder tidak diubah.

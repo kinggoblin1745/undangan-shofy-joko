@@ -1,0 +1,5 @@
+PENEMPATAN FOTO
+
+COVER / HALAMAN AWAL: shofy&joko.png (satu foto pasangan).
+BAGIAN MEMPELAI DI HALAMAN BAWAH: shofy.png dan joko.png (dua foto terpisah, masing-masing di kartu sendiri).
+Jangan mengganti foto pasangan di cover dengan foto individual.
